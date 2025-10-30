@@ -52,7 +52,7 @@ window.addEventListener('scroll', () => {
 // ==================== TYPING EFFECT ==================== //
 // You can customize the text array below to change what's typed
 const typedTextElement = document.querySelector('.typed-text');
-const textArray = ['Web Developer', 'Designer', 'Problem Solver', 'Creative Thinker'];
+const textArray = ['Web Developer', 'Designer', 'Problem Solver', 'Creative Thinker', 'Future Pilot'];
 const typingDelay = 100;
 const erasingDelay = 50;
 const newTextDelay = 2000;
@@ -301,3 +301,4 @@ document.head.appendChild(fadeOutStyle);
 
 console.log('%c🛫 Portfolio Loaded Successfully! ', 'background: #0077be; color: white; font-size: 16px; padding: 10px; border-radius: 5px;');
 console.log('%cReady to soar to new heights!', 'color: #0077be; font-size: 14px;');
+
